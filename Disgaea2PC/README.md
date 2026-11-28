@@ -1,4 +1,4 @@
-# Disgaea 2 PC — русификатор
+# Disgaea 2 PC – русификатор
 
 Полный русский перевод игры [Disgaea 2 PC](https://store.steampowered.com/app/495280/) (Nippon Ichi Software, NIS America) для Steam-версии.
 
