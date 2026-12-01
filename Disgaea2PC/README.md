@@ -2,7 +2,7 @@
 
 Полный русский перевод игры [Disgaea 2 PC](https://store.steampowered.com/app/495280/) (Nippon Ichi Software, NIS America) для Steam-версии.
 
-**[⬇ Скачать Disgaea2PC_Rus_1.4.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/disgaea-2-pc-v1.4)** (15 МБ)
+**[⬇ Скачать Disgaea2PC_Rus_1.3.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/disgaea-2-pc-v1.3)** (15 МБ)
 
 ![Титульный экран](images/01_title.png)
 
@@ -25,7 +25,7 @@
 ## Установка
 
 1. Закройте игру.
-2. Запустите `Disgaea2PC_Rus_1.4.exe`. Установщик сам найдёт игру в библиотеке Steam.
+2. Запустите `Disgaea2PC_Rus_1.3.exe`. Установщик сам найдёт игру в библиотеке Steam.
 3. Нажмите «Далее» до конца и играйте. В настройках игры должен быть выбран новый шрифт (включён по умолчанию).
 
 Установщик не содержит файлов игры: он собирает перевод из ваших файлов игры и сохраняет оригинал. Удалить его можно через «Параметры Windows → Приложения». Если Steam обновит игру или вы проверите целостность файлов, установите русификатор заново.
