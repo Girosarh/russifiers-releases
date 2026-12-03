@@ -4,7 +4,7 @@
 
 **[⬇ Скачать RomancingSaGaMS_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/romancing-saga-ms-v1.0)** (14 МБ)
 
-![Главное меню](images/01_menu.png)
+![Титульный экран](images/01_title.png)
 
 ## Что переведено
 
@@ -16,10 +16,14 @@
 - Характеристики с привычными сокращениями: СИЛ, ЖИВ, ЛОВ, ПРВ, ИНТ, ВОЛ, ЛЮБ, ХАР.
 - Ввод имени героя русскими буквами.
 
+![Главное меню](images/02_menu.png)
+![Лавка](images/03_shop.png)
+![Карта стоянки](images/04_map.png)
+
 HP, LP, WP, JP, BP оставлены латиницей, как в оригинале. На английском остались вступительные ролики (карта Мардиаса в видео).
 
-![Термины статуса](images/02_status.png)
-![Термины защиты](images/03_defense.png)
+![Термины статуса](images/05_status.png)
+![Термины защиты](images/06_defense.png)
 
 ## Установка
 
