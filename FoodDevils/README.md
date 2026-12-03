@@ -19,6 +19,7 @@
 ![Диалог](images/03_dialogue.jpg)
 ![Обучение](images/04_tutorial.jpg)
 ![Бой](images/05_combat.jpg)
+![Боец](images/06_unit.jpg)
 
 На английском остались логотип и озвучка.
 
