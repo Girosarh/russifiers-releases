@@ -2,9 +2,9 @@
 
 Русский перевод игры [Food Devils](https://store.steampowered.com/app/2861730/) (Studio Daimon) для Steam-версии.
 
-**[⬇ Скачать FoodDevils_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/food-devils-v1.0)** (3 МБ)
+**[⬇ Скачать FoodDevils_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/food-devils-v1.0)** (4 МБ)
 
-![Титульный экран](images/01_title.jpg)
+![Русификатор Food Devils](images/00_cover.png)
 
 ## Что переведено
 
