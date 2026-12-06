@@ -30,6 +30,8 @@
 3. Нажмите «Далее» до конца.
 4. В игре: Settings → Game Language → Russian.
 
+**Вариант без установщика:** [FoodDevils_Rus_1.0_files.zip](https://github.com/Girosarh/russifiers-releases/releases/download/food-devils-v1.0/FoodDevils_Rus_1.0_files.zip) (15 МБ). Сохраните оригиналы `FOOD DEVILS_Data\resources.assets` и `FOOD DEVILS_Data\Managed\Assembly-CSharp.dll`, затем скопируйте папку `FOOD DEVILS_Data` из архива в папку игры с заменой. Подходит только для сборки 26905642; вернуть оригинал можно проверкой целостности файлов в Steam.
+
 Установщик не содержит файлов игры: он накладывает патч на ваши файлы, а оригиналы сохраняет в папке `rus_backup`. Удалить перевод можно через «Параметры Windows → Приложения». Если Steam обновит игру, установите русификатор заново (или дождитесь новой версии, если установщик откажется). Сохранения не трогаются.
 
 ---
