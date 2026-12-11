@@ -5,6 +5,7 @@
 | Игра | Версия | Скачать |
 |------|--------|---------|
 | [The Book of Legends](TheBookOfLegends/) (Aldorlea Games, Steam) | 1.1 | [TheBookOfLegends_Rus_1.1.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/the-book-of-legends-v1.1) |
+| [Disgaea PC](DisgaeaPC/) (NIS America, Steam) | 1.0 | [DisgaeaPC_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/disgaea-pc-v1.0) |
 | [Disgaea 2 PC](Disgaea2PC/) (NIS America, Steam) | 1.3 | [Disgaea2PC_Rus_1.3.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/disgaea-2-pc-v1.3) |
 | [Greyfox](Greyfox/) (Lesley Dodd, Daniel Werner, Steam) | 1.0 | [Greyfox_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/greyfox-v1.0) |
 | [Romancing SaGa -Minstrel Song- Remastered](RomancingSaGaMS/) (Square Enix, Steam) | 1.0 | [RomancingSaGaMS_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/romancing-saga-ms-v1.0) |
