@@ -10,5 +10,6 @@
 | [Greyfox](Greyfox/) (Lesley Dodd, Daniel Werner, Steam) | 1.0 | [Greyfox_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/greyfox-v1.0) |
 | [Romancing SaGa -Minstrel Song- Remastered](RomancingSaGaMS/) (Square Enix, Steam) | 1.0 | [RomancingSaGaMS_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/romancing-saga-ms-v1.0) |
 | [Food Devils](FoodDevils/) (Studio Daimon, Steam) | 1.0 | [FoodDevils_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/food-devils-v1.0) |
+| [Chaos Front](ChaosFront/) (Chaos Galaxy Studio, Steam) | 1.0 | [ChaosFront_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/chaos-front-v1.0) |
 
 Все права на игры принадлежат их авторам. Русификаторы не содержат файлов игр и работают только с купленной копией.
