@@ -2,7 +2,7 @@
 
 Русский перевод игры [Food Devils](https://store.steampowered.com/app/2861730/) (Studio Daimon) для Steam-версии.
 
-**[⬇ Скачать FoodDevils_Rus_1.0.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/food-devils-v1.0)** (4 МБ)
+**[⬇ Скачать FoodDevils_Rus_1.1.exe](https://github.com/Girosarh/russifiers-releases/releases/tag/food-devils-v1.1)** (4 МБ)
 
 ![Русификатор Food Devils](images/00_cover.png)
 
@@ -13,7 +13,7 @@
 - Навыки, статусы, контракты, блюда, предметы, события вылазок, имена авантюристов, названия заданий.
 - Реплики с учётом пола Шефа: игра сама подставляет мужскую или женскую форму.
 
-В игре уже была незаконченная русская версия от разработчиков, но её не было в меню. Русификатор дописывает её (около 1000 реплик и 650 строк интерфейса), исправляет ошибки и включает русский язык.
+В игре уже есть незаконченная русская версия от разработчиков, но её нет в меню. Русификатор дописывает её, исправляет ошибки и включает русский язык.
 
 ![Выбор языка](images/02_settings.jpg)
 ![Диалог](images/03_dialogue.jpg)
@@ -26,11 +26,11 @@
 ## Установка
 
 1. Закройте игру.
-2. Запустите `FoodDevils_Rus_1.0.exe`. Установщик сам найдёт игру в библиотеке Steam.
+2. Запустите `FoodDevils_Rus_1.1.exe`. Установщик сам найдёт игру в библиотеке Steam.
 3. Нажмите «Далее» до конца.
 4. В игре: Settings → Game Language → Russian.
 
-**Вариант без установщика:** [FoodDevils_Rus_1.0_files.zip](https://github.com/Girosarh/russifiers-releases/releases/download/food-devils-v1.0/FoodDevils_Rus_1.0_files.zip) (15 МБ). Сохраните оригиналы `FOOD DEVILS_Data\resources.assets` и `FOOD DEVILS_Data\Managed\Assembly-CSharp.dll`, затем скопируйте папку `FOOD DEVILS_Data` из архива в папку игры с заменой. Подходит только для сборки 26905642; вернуть оригинал можно проверкой целостности файлов в Steam.
+**Вариант без установщика:** [FoodDevils_Rus_1.1_files.zip](https://github.com/Girosarh/russifiers-releases/releases/download/food-devils-v1.1/FoodDevils_Rus_1.1_files.zip) (15 МБ). Сохраните оригиналы `FOOD DEVILS_Data\resources.assets` и `FOOD DEVILS_Data\Managed\Assembly-CSharp.dll`, затем скопируйте папку `FOOD DEVILS_Data` из архива в папку игры с заменой. Подходит только для обновления игры от 19 декабря 2026 (сборка 27505463); вернуть оригинал можно проверкой целостности файлов в Steam.
 
 Установщик не содержит файлов игры: он накладывает патч на ваши файлы, а оригиналы сохраняет в папке `rus_backup`. Удалить перевод можно через «Параметры Windows → Приложения». Если Steam обновит игру, установите русификатор заново (или дождитесь новой версии, если установщик откажется). Сохранения не трогаются.
 
